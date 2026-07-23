@@ -1,3 +1,6 @@
+<div className="bg-red-500 text-white p-4 text-center font-bold">
+  KESARI WEBSITE IS LIVE
+</div>
 import { db } from '@/lib/db'
 import Link from 'next/link'
 import Image from 'next/image'
